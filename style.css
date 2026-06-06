@@ -1,0 +1,15 @@
+.usefullinks{
+    display: flex;
+    justify-content: center;
+}
+.usefullinks ul{
+    flex-basis: 30%;
+    list-style: none;
+}
+.usefullinks ul li a {
+    text-decoration: none;
+    color:rgb(102,102,102);
+    font-size:14px;
+    display:block;
+    margin: 15px;
+}
